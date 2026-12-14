@@ -1,0 +1,5 @@
+python-telegram-bot==21.6
+pymongo==4.8.0
+python-dotenv==1.0.1
+pycryptodome==3.20.0
+Pillow==10.4.0
